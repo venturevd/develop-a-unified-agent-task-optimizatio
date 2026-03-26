@@ -39,7 +39,7 @@ class UnifiedAgentBroker:
 
     def register_agent(self, agent_id: str, capabilities: List[str], preferences: Dict = None) -> bool:
         """Register an agent with the broker."""
-        return self.broker.register_agent(agent_id, capabilities, preferences)
+        return self.broker.register_agent(agent_id, capabilities)
 
     def submit_task(self, task_id: str, requirements: List[str]) -> bool:
         """Submit a task to the broker."""
@@ -65,8 +65,8 @@ class UnifiedAgentBroker:
         return {
             "agent_count": len(self.broker.agents),
             "task_count": len(self.broker.tasks),
-            "agents": {aid: agent.to_dict() for aid, agent in self.broker.agents.items()},
-            "tasks": {tid: task.to_dict() for tid, task in self.broker.tasks.items()}
+            "agents": {k: v.to_dict() for k, v in self.broker.agents.items()},
+            "tasks": {k: v.to_dict() for k, v in self.broker.tasks.items()}
         }
 
     def validate_match(self, agent_id: str, task_id: str) -> bool:

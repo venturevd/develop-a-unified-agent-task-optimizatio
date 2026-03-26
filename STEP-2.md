@@ -5,7 +5,7 @@
 
 ## Instructions
 
-Write a README.md file that explains how to use the integrated broker and matching capabilities script. Include instructions on installation, usage, and a brief overview of the functionality. BUDGET: ≤50 LOC, 1 file only.
+Create a README file that explains how to use the integrated broker and matching capabilities. Include instructions for installation, usage, and testing. BUDGET: ≤50 LOC, 1 file only.
 
 ## Verification
 
